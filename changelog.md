@@ -5,17 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.2] - 2026-12-02
+
+### Fixed
+
+- Ship Svelte 5.59.2 in the browser bundle, including upstream fixes for transition styles and `{#each}` outros.
 
 ### Documentation
 
 - Correct the jsbn attribution link in the archived as3crypto license to use an archived URL.
+- Describe the image map as an illustration of the manifold hypothesis in the README.
 
 ### Maintenance
 
 - Refresh Svelte, Vite, Vitest, Cloudflare tooling and shared-config requirements; update pnpm to 12.16.1 and the dependency-update workflow action.
 - Replace the `skills` dependency and prepare hook with pnpm-managed shared-config skills for `.agents/skills` and `.claude/skills`.
 - Use `shx rm` in `clean-deep` to remove the lockfile without staging its deletion in Git.
+- Update the bundled `svelte-tweakpane-ui` dependency to `1.7.0-preview.5`.
+- Add a historical changelog, generate new entries with Chagent 0.8 during `pnpm release`, and update the GitHub release-notes action.
+- Link the `modern-web-guidance` skill through pnpm in `.agents/skills` and `.claude/skills`.
+- Update the pnpm setup action used by CI and dependency updates, the GitHub metadata sync action, and the dependency-update action to 1.3.1.
+- Update pnpm to 12.25.1 and refresh Vite, Vitest, Svelte development tools, and Cloudflare deployment tooling. Adopt shared-config 8.15 and remove redundant local lint exclusions.
 
 ## [1.0.1] - 2026-10-21
 
@@ -50,6 +62,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Preserve the original ActionScript source, assets and compiled Flash application in `archive/`, with third-party license notices.
 - Set up the Svelte/Vite build, Cloudflare static deployment with version metadata, unit tests, shared linting and cross-platform CI/release automation.
 
-[Unreleased]: https://github.com/kitschpatrol/all-thumbs/compare/v1.0.1...HEAD
 [1.0.0]: https://github.com/kitschpatrol/all-thumbs/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/all-thumbs/compare/v1.0.0...v1.0.1
+[1.0.2]: https://github.com/kitschpatrol/all-thumbs/compare/v1.0.1...v1.0.2
