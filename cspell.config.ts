@@ -1,9 +1,8 @@
 import { cspellConfig } from '@kitschpatrol/cspell-config'
 
 export default cspellConfig({
-	ignorePaths: ['archive/**/*', '**/changelog.md'],
+	ignorePaths: ['archive/**/*'],
 	words: [
-		'chagent',
 		'gesturechange',
 		'gesturestart',
 		'istart',
@@ -16,6 +15,5 @@ export default cspellConfig({
 		'onzoomchange',
 		'ostart',
 		'ostop',
-		'trackpad',
 	],
 })
