@@ -11,13 +11,13 @@ Those are Copyright (c) 1998-2002 Paul Johnston & Contributors (paj@pajhome.org.
 SHA256 is a derivative work of jsSHA2 (https://anmar.eu.org/projects/jssha2/)
 jsSHA2 is Copyright (c) 2003-2004 Angel Marin (anmar@gmx.net)
 
-AESKey is a derivative work of aestable.c (http://www.geocities.com/malbrain/aestable_c.html)
+AESKey is a derivative work of aestable.c (https://web.archive.org/web/20091022082630/http://geocities.com/malbrain/aestable_c.html)
 aestable.c is Copyright (c) Karl Malbrain (malbrain@yahoo.com)
 
 BlowFishKey, DESKey and TripeDESKey are derivative works of the Bouncy Castle Crypto Package (https://www.bouncycastle.org)
 Those are Copyright (c) 2000-2004 The Legion Of The Bouncy Castle
 
-Base64 is copyright (c) 2006 Steve Webster (http://dynamicflash.com/goodies/base64)
+Base64 is copyright (c) 2006 Steve Webster (https://web.archive.org/web/20061105153412/http://www.dynamicflash.com/goodies/base64)
 
 Redistribution and use in source and binary forms, with or without modification,
 are permitted provided that the following conditions are met:
