@@ -38,6 +38,7 @@
 		"@cloudflare/vite-plugin": "^1.70.2",
 		"@kitschpatrol/chagent": "^0.8.0",
 		"@kitschpatrol/shared-config": "^8.15.0",
+		"@kitschpatrol/unplugin-mtow": "^1.0.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@types/node": "~24.13.6",
 		"bumpp": "^12.3.0",

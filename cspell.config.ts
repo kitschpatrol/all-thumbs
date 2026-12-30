@@ -8,6 +8,7 @@ export default cspellConfig({
 		'istart',
 		'istop',
 		'Mersenne',
+		'mtow',
 		'oncapture',
 		'onready',
 		'onreadychange',
