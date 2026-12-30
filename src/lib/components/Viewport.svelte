@@ -61,8 +61,7 @@
 	// floor rises with the window size instead
 	const MAX_PANES = 6000
 	/**
-	 * Ratio between zoom levels below 1x, where levels aren't tied to device
-	 * pixels
+	 * Ratio between zoom levels below 1x, where levels aren't tied to device pixels
 	 */
 	const ZOOM_STEP_FACTOR = 1.25
 	// Chrome reports a trackpad pinch as ctrl+wheel with deltaY near -100 per
@@ -1044,7 +1043,7 @@
 <div bind:this={containerElement} class="viewport-frame">
 	<canvas
 		bind:this={canvasElement}
-		class:dragging={isDragging}
+		class={{ dragging: isDragging }}
 		aria-label="Map of every 48 by 48 pixel image. Drag or use the arrow keys to pan, scroll or pinch to zoom, double-click an image to center it."
 		ondblclick={onDblClick}
 		onkeydown={onKeyDown}

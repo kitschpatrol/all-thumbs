@@ -268,6 +268,7 @@
 				min={ZOOM_MIN}
 				bind:value={app.zoom}
 			/>
+			<!-- svelte-ignore event_directive_deprecated (svelte-tweakpane-ui only dispatches events, it has no callback props) -->
 			<ButtonGrid
 				buttons={navButtons}
 				columns={3}
@@ -302,6 +303,7 @@
 					/>
 				</Element>
 			{/if}
+			<!-- svelte-ignore event_directive_deprecated (svelte-tweakpane-ui only dispatches events, it has no callback props) -->
 			<Button disabled={!cameraReady} title="Search" on:click={() => cameraRef?.capture()} />
 		</Folder>
 		<Folder
@@ -309,6 +311,7 @@
 			expanded={false}
 			title="Possibility Number"
 		>
+			<!-- svelte-ignore event_directive_deprecated (svelte-tweakpane-ui only dispatches events, it has no callback props) -->
 			<Textarea
 				live={true}
 				placeholder="Enter possibility number…"

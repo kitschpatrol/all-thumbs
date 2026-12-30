@@ -1,6 +1,5 @@
 allowBuilds:
   esbuild: true
-  unrs-resolver: true
   workerd: true
 minimumReleaseAgeExclude:
   - '@kitschpatrol/mtow@1.0.0'
@@ -8,12 +7,16 @@ minimumReleaseAgeExclude:
   - lognow@0.9.1
   - metascope@0.15.1
   - unplugin-metascope@1.0.0
-peerDependencyRules:
-  allowedVersions:
-    # Remove once the installed version declares ESLint 10 support.
-    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
-    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
-    eslint-plugin-jsx-a11y@6>eslint: ^10.0.0
+overrides:
+  # These callers use glob's promise API. Remove each override when the caller upgrades from glob 10.
+  '@npmcli/map-workspaces@3>glob@10': ^15.0.0
+  '@npmcli/package-json@5>glob@10': ^15.0.0
+  # Remove once the installed version declares ESLint 10 support.
+  # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
+  # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
+  eslint-plugin-jsx-a11y@6>eslint:peer: ^10.0.0
+  # unified-engine 11 uses hasMagic() and the promise returned by glob(). Remove when v11 leaves the tree.
+  'unified-engine@11>glob@10': ^15.0.0
 permissions:
   '@kitschpatrol/shared-config':
     skills: true

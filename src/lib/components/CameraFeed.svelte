@@ -10,8 +10,7 @@
 		// Seconds between automatic captures while the shutter is on
 		autoShutterInterval: number
 		/**
-		 * Start the camera (prompting for permission) as soon as the component
-		 * mounts
+		 * Start the camera (prompting for permission) as soon as the component mounts
 		 */
 		autoStart: boolean
 		autoThreshold: boolean
@@ -67,8 +66,7 @@
 	/**
 	 * Map a getUserMedia failure to the status the UI should show.
 	 *
-	 * @param error - Rejection value from `getUserMedia`, usually a
-	 *   `DOMException`
+	 * @param error - Rejection value from `getUserMedia`, usually a `DOMException`
 	 *
 	 * @returns The status to show for this failure
 	 */
@@ -400,8 +398,7 @@
 			<canvas
 				bind:this={displayCanvasElement}
 				style:--bw-opacity={cameraOverlay}
-				class="bw-canvas"
-				class:fade-in={fadeIn}
+				class={['bw-canvas', { 'fade-in': fadeIn }]}
 				height={CAPTURE_HEIGHT * DISPLAY_SCALE}
 				width={CAPTURE_WIDTH * DISPLAY_SCALE}
 			></canvas>
