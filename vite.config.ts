@@ -1,5 +1,6 @@
 import { cloudflare } from '@cloudflare/vite-plugin'
 import { svelte, vitePreprocess } from '@sveltejs/vite-plugin-svelte'
+import metascope from 'unplugin-metascope/vite'
 import { defineConfig } from 'vite'
 
 const base = '/all-thumbs'
@@ -33,6 +34,7 @@ export default defineConfig(({ command, isPreview }) => ({
 		}),
 		// Svelte options live here instead of in a svelte.config.js
 		svelte({ configFile: false, preprocess: vitePreprocess() }),
+		metascope(),
 	],
 	server: {
 		open: process.env.CI === undefined,
