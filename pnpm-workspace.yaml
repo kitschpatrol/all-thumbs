@@ -1,5 +1,4 @@
 allowBuilds:
-  esbuild: true
   workerd: true
 minimumReleaseAgeExclude:
   - '@kitschpatrol/mtow@1.0.0'
@@ -17,6 +16,10 @@ overrides:
   eslint-plugin-jsx-a11y@6>eslint:peer: ^10.0.0
   # unified-engine 11 uses hasMagic() and the promise returned by glob(). Remove when v11 leaves the tree.
   'unified-engine@11>glob@10': ^15.0.0
+  # Miniflare and the Cloudflare Vite plugin pin this vulnerable version. Remove when neither does.
+  # https://github.com/advisories/GHSA-rx28-c24h-x234
+  # https://github.com/advisories/GHSA-w7p6-25gg-jppr
+  ws@8.23.1: ^8.23.4
 permissions:
   '@kitschpatrol/shared-config':
     skills: true
