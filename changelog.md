@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.0.3] - 2026-12-31
+
+### Documentation
+
+- Correct the `aestable.c` and Base64 attribution links in the archived as3crypto license to use archived URLs.
+
+### Maintenance
+
+- Generate `version.json` during the Vite build with `unplugin-metascope`, replacing the standalone version script.
+- Check builds against Cloudflare Workers paid plan limits with `@kitschpatrol/unplugin-mtow`.
+- Update the bundled Svelte and `svelte-tweakpane-ui` dependencies to 5.63.1 and `1.7.0-preview.6`.
+- Modernize Svelte class bindings in the camera feed and viewport, and suppress event directive deprecation warnings for Tweakpane controls that still require `on:` handlers.
+- Update pnpm to 12.31.0, Chagent to 0.11 and shared-config to 8.16. Refresh Vite, Svelte development tools, `modern-web-guidance` and `poptab`, and remove the local Knip exception for `modern-web-guidance`.
+- Use pnpm overrides for `glob` 15 in npm tooling and `unified-engine`, the ESLint 10 peer exception for `eslint-plugin-jsx-a11y`, and `ws` 8.23.4 or later in Cloudflare tooling.
+- Verify release tags against the default branch with `git merge-base --is-ancestor` and update the GitHub release and release-notes actions.
+- Update the Node.js setup, GitHub metadata sync and dependency-update actions, and fetch the full Git history for dependency updates.
+- Migrate from Wrangler to `cf` and the Cloudflare Vite plugin 2. Share the `/all-thumbs` asset base through `cloudflare.config.ts` and remove the post-build asset relocation script.
+- Deploy releases with `cf deploy --prebuilt` and check the prebuilt deployment with `--dry-run` in CI.
+- Move permanent `/48x48` redirects to a Cloudflare Worker. Test that redirects to `/all-thumbs` preserve subpaths, query strings and the original host, and that unmatched requests return an empty 404.
+
 ## [1.0.2] - 2026-12-02
 
 ### Fixed
@@ -65,3 +85,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.0.0]: https://github.com/kitschpatrol/all-thumbs/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/all-thumbs/compare/v1.0.0...v1.0.1
 [1.0.2]: https://github.com/kitschpatrol/all-thumbs/compare/v1.0.1...v1.0.2
+[1.0.3]: https://github.com/kitschpatrol/all-thumbs/compare/v1.0.2...v1.0.3
