@@ -46,7 +46,7 @@
 		"modern-web-guidance": "^1.0.5",
 		"poptab": "^1.2.4",
 		"shx": "^0.4.0",
-		"svelte": "^5.63.1",
+		"svelte": "^5.64.0",
 		"svelte-check": "^4.8.2",
 		"svelte-tweakpane-ui": "^1.7.0-preview.6",
 		"typescript": "~6.0.3",
